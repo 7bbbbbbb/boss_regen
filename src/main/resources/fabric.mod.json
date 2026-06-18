@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "boss_regen",
+	"version": "${version}",
+	"name": "Boss Healing",
+	"description": "Bosses regain all of their health when defeating all nearby players.",
+	"authors": [
+		"x7bbbbbbb"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/boss_regen/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.x7bbbbbbb.boss_regen.BossRegeneration"
+		],
+		"fabric-datagen": [
+			"net.x7bbbbbbb.boss_regen.BossRegenerationDataGenerator"
+		]
+	},
+	"mixins": [
+		"boss_regen.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
