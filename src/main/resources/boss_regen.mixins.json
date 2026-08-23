@@ -4,12 +4,16 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "BossArmorScalerMixin",
-    "BossRegenMixin"
+    "BossPersistenceMixin",
+    "BossRegenMixin",
+    "BossLootChestMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-	}
+  },
+  "client": [
+  ]
 }

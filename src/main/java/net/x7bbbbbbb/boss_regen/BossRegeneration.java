@@ -12,7 +12,7 @@ public class BossRegeneration implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("[Boss Health Tweaks] Don't forget to add all bosses to the #c:bosses tag!");
+		LOGGER.info("[Boss Health Tweaks] Don't forget to add bosses to the tags from boss_regen.");
         ConfigManager.load();
 	}
 }

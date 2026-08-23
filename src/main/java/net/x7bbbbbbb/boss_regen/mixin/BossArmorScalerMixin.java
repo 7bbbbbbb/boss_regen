@@ -21,9 +21,9 @@ public abstract class BossArmorScalerMixin {
 
     @Shadow public abstract EntityAttributeInstance getAttributeInstance(net.minecraft.registry.entry.RegistryEntry<net.minecraft.entity.attribute.EntityAttribute> attribute);
     @Unique
-    private static final TagKey<EntityType<?>> BOSSES_TAG = TagKey.of(
+    private static final TagKey<EntityType<?>> HAS_ARMOR_SCALING = TagKey.of(
             RegistryKeys.ENTITY_TYPE,
-            Identifier.of("c", "bosses")
+            Identifier.of("boss_regen", "has_armor_scaling")
     );
     @Unique
     private static final Identifier ARMOR_MODIFIER_ID = Identifier.of("boss_regen", "boss_armor_scaling");
@@ -34,7 +34,7 @@ public abstract class BossArmorScalerMixin {
     private void scaleBossArmor(CallbackInfo ci) {
         LivingEntity entity = (LivingEntity) (Object) this;
 
-        if (!entity.getWorld().isClient() && entity.age % 20 == 0 && entity.getType().isIn(BOSSES_TAG)) {
+        if (!entity.getWorld().isClient() && entity.age % 20 == 0 && entity.getType().isIn(HAS_ARMOR_SCALING)) {
             if (entity.getWorld().getServer() != null) {
                 int playerCount = entity.getWorld().getServer().getPlayerManager().getCurrentPlayerCount();
                 double armorPerExtraPlayer = ConfigManager.getConfig().armorBonusPerExtraPlayer;

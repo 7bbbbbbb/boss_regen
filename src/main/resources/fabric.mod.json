@@ -2,8 +2,8 @@
 	"schemaVersion": 1,
 	"id": "boss_regen",
 	"version": "${version}",
-	"name": "Boss Healing",
-	"description": "Bosses regain all of their health when defeating all nearby players.",
+	"name": "Boss Tweaks",
+	"description": "Bosses regain all of their health when defeating all nearby players and more...",
 	"authors": [
 		"x7bbbbbbb"
 	],
@@ -11,7 +11,7 @@
 		"homepage": "",
 		"sources": ""
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/boss_regen/icon.png",
 	"environment": "*",
 	"entrypoints": {
